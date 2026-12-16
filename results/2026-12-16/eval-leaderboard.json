@@ -1,7 +1,7 @@
 {
   "windowDays": 14,
   "region": "us-east4",
-  "updatedAt": "2026-12-15T08:00:58.384Z",
+  "updatedAt": "2026-12-16T08:01:14.084Z",
   "entries": [
     {
       "provider": "groq",
@@ -9,11 +9,11 @@
       "model": "GPT-OSS 120B",
       "runs": 14,
       "status": "ok",
-      "accuracyPct": 97.6,
+      "accuracyPct": 98.8,
       "tasksTruncated": 0,
-      "costPerCorrectUsd": 0.000076,
+      "costPerCorrectUsd": 0.000075,
       "costPerAnswerUsd": 0.000074,
-      "reasoningOverheadPct": 88.9,
+      "reasoningOverheadPct": 88.8,
       "avgTimeToAnswerMs": 629,
       "taskBreakdown": [
         {
@@ -27,8 +27,8 @@
           "taskId": "date-interval",
           "label": "Cálculo de fechas",
           "attempts": 14,
-          "passes": 12,
-          "passRatePct": 86
+          "passes": 13,
+          "passRatePct": 93
         },
         {
           "taskId": "json-extraction",
@@ -70,10 +70,10 @@
       "status": "ok",
       "accuracyPct": 100,
       "tasksTruncated": 0,
-      "costPerCorrectUsd": 0.000104,
-      "costPerAnswerUsd": 0.000104,
-      "reasoningOverheadPct": 89.3,
-      "avgTimeToAnswerMs": 246,
+      "costPerCorrectUsd": 0.000106,
+      "costPerAnswerUsd": 0.000106,
+      "reasoningOverheadPct": 89.6,
+      "avgTimeToAnswerMs": 241,
       "taskBreakdown": [
         {
           "taskId": "arithmetic",
@@ -125,55 +125,55 @@
       "provider": "gemini",
       "name": "Google AI Studio",
       "model": "Gemini 3.6 Flash",
-      "runs": 13,
+      "runs": 14,
       "status": "ok",
       "accuracyPct": 100,
       "tasksTruncated": 0,
-      "costPerCorrectUsd": 0.002324,
-      "costPerAnswerUsd": 0.002324,
+      "costPerCorrectUsd": 0.002306,
+      "costPerAnswerUsd": 0.002306,
       "reasoningOverheadPct": 97.8,
-      "avgTimeToAnswerMs": 1909,
+      "avgTimeToAnswerMs": 1969,
       "taskBreakdown": [
         {
           "taskId": "arithmetic",
           "label": "Aritmética",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "date-interval",
           "label": "Cálculo de fechas",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "json-extraction",
           "label": "Extracción JSON",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "strict-format",
           "label": "Formato estricto",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "trap-question",
           "label": "Pregunta trampa",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "invalid-premise",
           "label": "Premisa inválida",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         }
       ],
@@ -184,55 +184,55 @@
       "provider": "nvidia",
       "name": "NVIDIA NIM",
       "model": "Nemotron 3.5 Lightning 30B",
-      "runs": 13,
+      "runs": 14,
       "status": "ok",
-      "accuracyPct": 98.7,
+      "accuracyPct": 98.8,
       "tasksTruncated": 0,
       "costPerCorrectUsd": null,
       "costPerAnswerUsd": null,
       "reasoningOverheadPct": 98.7,
-      "avgTimeToAnswerMs": 5739,
+      "avgTimeToAnswerMs": 6055,
       "taskBreakdown": [
         {
           "taskId": "arithmetic",
           "label": "Aritmética",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "date-interval",
           "label": "Cálculo de fechas",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "json-extraction",
           "label": "Extracción JSON",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "strict-format",
           "label": "Formato estricto",
-          "attempts": 13,
-          "passes": 12,
-          "passRatePct": 92
+          "attempts": 14,
+          "passes": 13,
+          "passRatePct": 93
         },
         {
           "taskId": "trap-question",
           "label": "Pregunta trampa",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         },
         {
           "taskId": "invalid-premise",
           "label": "Premisa inválida",
-          "attempts": 13,
-          "passes": 13,
+          "attempts": 14,
+          "passes": 14,
           "passRatePct": 100
         }
       ],

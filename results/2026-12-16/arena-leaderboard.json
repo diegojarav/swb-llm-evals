@@ -1,7 +1,7 @@
 {
   "windowDays": 7,
   "region": "us-east4",
-  "updatedAt": "2026-12-16T03:00:08.633Z",
+  "updatedAt": "2026-12-16T15:00:09.768Z",
   "entries": [
     {
       "provider": "cerebras",
@@ -14,7 +14,7 @@
       "truncatedPings": 0,
       "ttftP90Ms": 374,
       "consistency": 1.5,
-      "totalMs": 311,
+      "totalMs": 308,
       "totalP90Ms": 417,
       "tier": "paid",
       "outputPricePerMTok": 0.75,
@@ -24,7 +24,7 @@
       "driftSuspected": false,
       "lastErrorKind": null,
       "ttftMs": 256,
-      "tokensPerSec": 1837,
+      "tokensPerSec": 1907,
       "tokenSource": "reported"
     },
     {
@@ -39,7 +39,7 @@
       "ttftP90Ms": 700,
       "consistency": 1.6,
       "totalMs": 635,
-      "totalP90Ms": 891,
+      "totalP90Ms": 865,
       "tier": "free",
       "outputPricePerMTok": 0.6,
       "tpmLimit": 12000,
@@ -47,7 +47,7 @@
       "status": "ok",
       "driftSuspected": false,
       "lastErrorKind": null,
-      "ttftMs": 439,
+      "ttftMs": 450,
       "tokensPerSec": 530,
       "tokenSource": "reported"
     },
@@ -60,10 +60,10 @@
       "successRate": 100,
       "timedSamples": 28,
       "truncatedPings": 0,
-      "ttftP90Ms": 3973,
+      "ttftP90Ms": 4017,
       "consistency": 1.2,
-      "totalMs": 3570,
-      "totalP90Ms": 4206,
+      "totalMs": 3610,
+      "totalP90Ms": 4321,
       "tier": "paid",
       "outputPricePerMTok": 7.5,
       "tpmLimit": null,
@@ -71,8 +71,8 @@
       "status": "ok",
       "driftSuspected": false,
       "lastErrorKind": null,
-      "ttftMs": 3277,
-      "tokensPerSec": 284,
+      "ttftMs": 3325,
+      "tokensPerSec": 280,
       "tokenSource": "reported"
     },
     {
@@ -85,7 +85,7 @@
       "timedSamples": 28,
       "truncatedPings": 0,
       "ttftP90Ms": 336,
-      "consistency": 2,
+      "consistency": 1.9,
       "totalMs": 1029,
       "totalP90Ms": 2006,
       "tier": "free",
@@ -95,7 +95,7 @@
       "status": "ok",
       "driftSuspected": false,
       "lastErrorKind": null,
-      "ttftMs": 171,
+      "ttftMs": 173,
       "tokensPerSec": 107,
       "tokenSource": "reported"
     }
